@@ -1,0 +1,16 @@
+D:\DAC\Practise_August26\DOT-NET practise\Assignment1\Assignment3_TASK1\Assignment3_TASK1\bin\Debug\net10.0\Assignment3_TASK1.exe
+D:\DAC\Practise_August26\DOT-NET practise\Assignment1\Assignment3_TASK1\Assignment3_TASK1\bin\Debug\net10.0\Assignment3_TASK1.deps.json
+D:\DAC\Practise_August26\DOT-NET practise\Assignment1\Assignment3_TASK1\Assignment3_TASK1\bin\Debug\net10.0\Assignment3_TASK1.runtimeconfig.json
+D:\DAC\Practise_August26\DOT-NET practise\Assignment1\Assignment3_TASK1\Assignment3_TASK1\bin\Debug\net10.0\Assignment3_TASK1.runtimeconfig.dev.json
+D:\DAC\Practise_August26\DOT-NET practise\Assignment1\Assignment3_TASK1\Assignment3_TASK1\bin\Debug\net10.0\Assignment3_TASK1.dll
+D:\DAC\Practise_August26\DOT-NET practise\Assignment1\Assignment3_TASK1\Assignment3_TASK1\bin\Debug\net10.0\Assignment3_TASK1.pdb
+D:\DAC\Practise_August26\DOT-NET practise\Assignment1\Assignment3_TASK1\Assignment3_TASK1\obj\Debug\net10.0\Assignment3_TASK1.GeneratedMSBuildEditorConfig.editorconfig
+D:\DAC\Practise_August26\DOT-NET practise\Assignment1\Assignment3_TASK1\Assignment3_TASK1\obj\Debug\net10.0\Assignment3_TASK1.AssemblyInfoInputs.cache
+D:\DAC\Practise_August26\DOT-NET practise\Assignment1\Assignment3_TASK1\Assignment3_TASK1\obj\Debug\net10.0\Assignment3_TASK1.AssemblyInfo.cs
+D:\DAC\Practise_August26\DOT-NET practise\Assignment1\Assignment3_TASK1\Assignment3_TASK1\obj\Debug\net10.0\Assignment3_TASK1.csproj.CoreCompileInputs.cache
+D:\DAC\Practise_August26\DOT-NET practise\Assignment1\Assignment3_TASK1\Assignment3_TASK1\obj\Debug\net10.0\Assignment3_TASK1.dll
+D:\DAC\Practise_August26\DOT-NET practise\Assignment1\Assignment3_TASK1\Assignment3_TASK1\obj\Debug\net10.0\refint\Assignment3_TASK1.dll
+D:\DAC\Practise_August26\DOT-NET practise\Assignment1\Assignment3_TASK1\Assignment3_TASK1\obj\Debug\net10.0\Assignment3_TASK1.pdb
+D:\DAC\Practise_August26\DOT-NET practise\Assignment1\Assignment3_TASK1\Assignment3_TASK1\obj\Debug\net10.0\Assignment3_TASK1.genruntimeconfig.cache
+D:\DAC\Practise_August26\DOT-NET practise\Assignment1\Assignment3_TASK1\Assignment3_TASK1\obj\Debug\net10.0\ref\Assignment3_TASK1.dll
+D:\DAC\Practise_August26\DOT-NET practise\Assignment1\Assignment3_TASK1\Assignment3_TASK1\obj\Debug\net10.0\Assignme.61D85A38.Up2Date
